@@ -7,9 +7,9 @@ from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import silhouette_score
 
-st.set_page_config(page_title='AI 기반 고객 맞춤형 마케팅 시스템', layout='wide')
+st.set_page_config(page_title='AI 쇼핑몰 고객 분석 시스템', layout='wide')
 if not st.session_state.get('authenticated', False):
-    st.title('AI 기반 고객 맞춤형 마케팅 시스템')
+    st.title('AI 쇼핑몰 고객 분석 시스템')
     with st.form('login'):
         password = st.text_input('접속 비밀번호', type='password')
         if st.form_submit_button('접속'):
